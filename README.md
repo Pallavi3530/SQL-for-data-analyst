@@ -69,7 +69,7 @@ This task strengthened my ability to:
 
 **Dataset🔗** https://www.kaggle.com/datasets/jeetahirwar/northwind-traders
 
-🔗 [LinkedIn] www.linkedin.com/in/vaibhav-saloora-25a3562b2
+
 
 ## Click on Screenshots.pdf to view all the screenshots 🖼️.
 
